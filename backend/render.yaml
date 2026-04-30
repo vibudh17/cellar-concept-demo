@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: wine-chatbot-backend
+    env: node
+    plan: free
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: FRONTEND_URL
+        value: "https://your-frontend-url.vercel.app"
